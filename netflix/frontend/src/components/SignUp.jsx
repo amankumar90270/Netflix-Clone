@@ -45,7 +45,7 @@ const SignUp = () => {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="abc@gmail.com"
+              placeholder="Enter Your Gmail"
               className="w-full h-[50px] bg-[#333] text-white rounded px-5 text-base"
             />
 
