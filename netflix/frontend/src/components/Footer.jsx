@@ -5,7 +5,7 @@ function Footer() {
     <div className="text-[#737373] md:px-10">
         <div className="py-20">
         <p>Developed by Aman Kumar</p>
-        <p>Read about Netflix TV shows and movies  and watch bonus videos on abc.com</p>
+        <p>Read about CineMind TV shows and movies  and watch bonus videos on abc.com</p>
         </div>
         <p className="pb-5">Question? Contact us.</p>
 
@@ -28,7 +28,7 @@ function Footer() {
                 <li>Accounts</li>
                 <li>Ways to Watch</li>
                 <li>Corporate Information</li>
-                <li>Only on Netflix</li>
+                <li>Only on CineMind</li>
             </ul>
 
             <ul className="flex flex-col space-y-2">
