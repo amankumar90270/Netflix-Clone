@@ -46,6 +46,6 @@ The app features a dynamic user interface, an AI-powered movie recommendation sy
 ---
 
 ## 🎥 Demo
-
+- (https://netflix-ai-1.onrender.com/)
 
 ---
