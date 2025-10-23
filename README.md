@@ -1,3 +1,6 @@
+### 🔗 DEMO VIDEO
+- [DEMO VIDEO](https://www.linkedin.com/posts/aman-kumar-b10a99340_fullstack-react-nodejs-activity-7373046593572319232-Umsx?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFWXE_wBBKv3LXJzPp95psPwk2TyC_vVugU) → DEMO VIDEO
+
 # 🎬 React Movie Streaming App
 
 A modern, responsive movie streaming application built with **React**.  
