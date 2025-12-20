@@ -42,7 +42,7 @@ function Navbar() {
           <input
             type="text"
             className="bg-[#333333] px-4 py-2 rounded-full min-w-72 pr-10 outline-none"
-            placeholder="Search..."
+            placeholder="Coming Soon..."
           />
           <Search className="absolute h-5 w-5 top-2 right-4" />
         </div>
