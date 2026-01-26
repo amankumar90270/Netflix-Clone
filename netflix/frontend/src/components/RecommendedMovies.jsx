@@ -45,7 +45,7 @@ const RecommendedMovies = ({ movieTitles }) => {
   }, [movieTitles]);
 
   if (loading) {
-    return <p>Loading...</p>;
+    return <p className="text-[#e50914] font-bold">Loading...</p>;
   }
 
   return (

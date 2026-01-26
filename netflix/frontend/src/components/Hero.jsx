@@ -26,7 +26,7 @@ fetch('https://api.themoviedb.org/3/movie/upcoming?language=en-US&page=1', optio
 },[])
 
     if(!movie){
-        return <p className="">Loading Screen</p>;
+        return <p className="text-[#e50914] font-semibold">Loading Screen</p>;
     }
  
     return (

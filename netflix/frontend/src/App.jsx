@@ -18,7 +18,10 @@ const App = () => {
   }, [fetchUser])
 
   if (fetchingUser){
-    return <p> Loading </p>
+    return <div className='flex justify-center items-center h-screen'> 
+    <p className='text-[#e50914] text-3xl font-bold'>Loading......</p>  
+    </div>
+    
   }
 
   return (
